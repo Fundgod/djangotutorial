@@ -1,1 +1,4 @@
 .venv/
+djangotutorial/mysite/__pycache__/
+djangotutorial/polls/__pycache__/
+djangotutorial/db.sqlite3
