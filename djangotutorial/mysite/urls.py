@@ -18,6 +18,8 @@ from django.contrib import admin
 from django.urls import include, path
 
 urlpatterns = [
+    # When this "Main Page" sees a request to the "polls/" path,
+    # it routes that request to the polls.urls module.
     path('polls/', include("polls.urls")),
     path('admin/', admin.site.urls),
 ]

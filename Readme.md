@@ -1,0 +1,1 @@
+Hello, it's my work on tutorial of django. It might be useful in future projects, so I better learn it now!
