@@ -2,3 +2,4 @@
 djangotutorial/mysite/__pycache__/
 djangotutorial/polls/__pycache__/
 djangotutorial/db.sqlite3
+djangotutorial/polls/migrations/__pycache__

@@ -31,6 +31,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'polls.apps.PollsConfig', # from goes to polls, and reads models?
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',

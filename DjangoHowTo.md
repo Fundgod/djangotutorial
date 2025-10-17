@@ -19,3 +19,19 @@ Create an app for your project
 # $ python manage.py startapp polls
 (This is more like an another branch for the same project, perhaps it helps to not overcomplicate)
 
+#### PART 2
+As I see it, models file and migrations dir are build automatically for app, but not for <mysite>. Does it have some principle?
+
+
+# Three-step guide to making model changes:
+Change your models (in models.py).
+
+Run "python manage.py makemigrations" to create migrations for those changes
+
+Run "python manage.py migrate" to apply those changes to the database.
+
+
+# Creating an admin user
+python manage.py createsuperuser
+
+pass 1*8zcxcxzvds
